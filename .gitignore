@@ -1,0 +1,12 @@
+# 第三方論文不上傳
+papers/*.pdf
+
+# 權重與資料集
+*.pth
+*.pt
+*.ckpt
+data/
+
+__pycache__/
+~$*
+.DS_Store
